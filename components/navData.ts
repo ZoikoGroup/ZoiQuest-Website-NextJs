@@ -52,10 +52,10 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Content & operations",
         links: [
-          { label: "Content opportunities", href: "#content-opportunities" },
-          { label: "International & local SEO", href: "#international-local-seo" },
-          { label: "Commerce & paid signals", href: "#commerce-paid-signals" },
-          { label: "Reports & governed workflows", href: "#reports-workflows" },
+          { label: "Content opportunities", href: "/content-opportunities" },
+          { label: "International & local SEO", href: "/international-local-seo-v2" },
+          { label: "Commerce & paid signals", href: "/commerce-paid-signals" },
+          { label: "Reports & governed workflows", href: "/reports-governed-workflows" },
         ],
       },
     ],
@@ -70,7 +70,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "By organization",
         links: [
-          { label: "Enterprise", href: "#enterprise" },
+          { label: "Enterprise", href: "/enterprise" },
           { label: "Mid-market teams", href: "#mid-market" },
           { label: "Growing businesses", href: "#growing-businesses" },
           { label: "Agencies & consultancies", href: "#agencies" },

@@ -1,0 +1,15 @@
+export { default as Hero } from "./Hero";
+export { default as EnterpriseView } from "./EnterpriseView";
+export { default as Vocabulary } from "./Vocabulary";
+export { default as Needs } from "./Needs";
+export { default as Methodology } from "./Methodology";
+export { default as DataBoundaries } from "./DataBoundaries";
+export { default as IdentityAccess } from "./IdentityAccess";
+export { default as Residency } from "./Residency";
+export { default as BuyerAssurance } from "./BuyerAssurance";
+export { default as EvidenceBanner } from "./EvidenceBanner";
+export { default as Procurement } from "./Procurement";
+export { default as Audience } from "./Audience";
+export { default as Independent } from "./Independent";
+export { default as Faq } from "./Faq";
+export { default as Cta } from "./Cta";

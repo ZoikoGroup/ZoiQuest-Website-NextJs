@@ -19,18 +19,20 @@ export function SectionHeader({
   lines,
   intro,
   center = false,
+  titleClassName = H2,
 }: {
   eyebrow: string;
   title?: string;
   lines?: string[];
   intro?: string;
   center?: boolean;
+  titleClassName?: string;
 }) {
   return (
     <Reveal>
       <div className={`flex flex-col gap-4 ${center ? "items-center text-center" : ""}`}>
         <Eyebrow>{eyebrow}</Eyebrow>
-        <SplitText as="h2" text={title} lines={lines} className={H2} />
+        <SplitText as="h2" text={title} lines={lines} className={titleClassName} />
         {intro && (
           <p className="max-w-[790px] text-lg leading-7 text-[#51696B] sm:text-[20px] sm:leading-[32px]">
             {intro}
@@ -56,17 +58,19 @@ export function ImageCardSection({
   intro,
   items,
   bg = "white",
+  titleClassName,
 }: {
   eyebrow: string;
   title: string;
   intro?: string;
   items: ImageCardItem[];
   bg?: keyof typeof BG;
+  titleClassName?: string;
 }) {
   return (
     <section className={`w-full ${BG[bg]} ${SECTION_Y}`}>
       <div className={CONTAINER}>
-        <SectionHeader eyebrow={eyebrow} title={title} intro={intro} />
+        <SectionHeader eyebrow={eyebrow} title={title} intro={intro} titleClassName={titleClassName} />
         <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-6">
           {items.map(({ Icon, title: t, text, image, alt }, i) => (
             <Reveal key={t} delay={i * 80}>
@@ -103,17 +107,19 @@ export function EdgeCardSection({
   intro,
   items,
   bg = "white",
+  titleClassName,
 }: {
   eyebrow: string;
   title: string;
   intro?: string;
   items: { title: string; text: string; color: string }[];
   bg?: keyof typeof BG;
+  titleClassName?: string;
 }) {
   return (
     <section className={`w-full ${BG[bg]} ${SECTION_Y}`}>
       <div className={CONTAINER}>
-        <SectionHeader eyebrow={eyebrow} title={title} intro={intro} />
+        <SectionHeader eyebrow={eyebrow} title={title} intro={intro} titleClassName={titleClassName} />
         <div className="mt-12 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-5">
           {items.map((it, i) => (
             <Reveal key={it.title} delay={i * 70}>
