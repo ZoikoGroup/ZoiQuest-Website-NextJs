@@ -72,8 +72,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "Enterprise", href: "/enterprise" },
           { label: "Mid-market teams", href: "#mid-market" },
-          { label: "Growing businesses", href: "#growing-businesses" },
-          { label: "Agencies & consultancies", href: "#agencies" },
+          { label: "Growing businesses", href: "/growing-businesses" },
+          { label: "Agencies & consultancies", href: "/challenge-agencies-consultancies" },
         ],
       },
       {
