@@ -1,0 +1,44 @@
+import Image from "next/image";
+import { Reveal, SplitText } from "@/components/home";
+import { CONTAINER, Eyebrow } from "@/components/rank-tracking/ui";
+
+/** Section 12 — Evidence over hype (full-width image band) */
+export default function EvidenceBanner() {
+  return (
+    <section className="relative flex min-h-[400px] w-full items-center overflow-hidden bg-[#0A3A40] lg:min-h-[461px]">
+      <Image
+        src="/images/growing-businesses/banner-evidence-over-hype.webp"
+        alt=""
+        fill
+        sizes="100vw"
+        className="object-cover"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0"
+        style={{
+          backgroundImage:
+            "linear-gradient(90deg, rgba(7, 40, 44, 0.9) 0%, rgba(7, 40, 44, 0.5) 100%)",
+        }}
+      />
+
+      <Reveal className="relative z-10 w-full">
+        <div className={`${CONTAINER} py-16`}>
+          <div className="flex max-w-[697px] flex-col gap-3.5">
+            <Eyebrow tone="dark">Evidence over hype</Eyebrow>
+            <SplitText
+              as="h2"
+              lines={["One honest next step beats ten", "empty promises."]}
+              className="text-3xl font-bold leading-[1.08] tracking-[-0.018em] text-white sm:text-[44px] sm:leading-[47.52px]"
+            />
+            <p className="max-w-[634px] text-lg leading-7 text-[#CFE7E4] sm:text-[20px] sm:leading-[32px]">
+              We explain where customers find you, show the evidence with its
+              limits, and help you pick one realistic priority — no scan, no
+              guarantee, no hype.
+            </p>
+          </div>
+        </div>
+      </Reveal>
+    </section>
+  );
+}
