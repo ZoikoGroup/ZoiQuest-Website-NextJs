@@ -88,7 +88,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "By challenge",
         links: [
-          { label: "Multi-brand governance", href: "#multi-brand" },
+          { label: "Multi-brand governance", href: "/multi-brand-governance" },
           { label: "Global visibility", href: "#global-visibility" },
           { label: "AI answer discoverability", href: "#ai-discoverability" },
           { label: "Organic + paid coordination", href: "#organic-paid" },
