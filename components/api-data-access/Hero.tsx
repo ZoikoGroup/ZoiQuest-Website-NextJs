@@ -1,0 +1,86 @@
+import Image from "next/image";
+import { SplitText } from "@/components/home";
+import { FileSearchIcon } from "@/components/commerce-paid-signals/icons";
+import { ShieldCheckIcon } from "@/components/rank-tracking/icons";
+import { GhostButton, PrimaryButton } from "@/components/rank-tracking/ui";
+import { LayersIcon, RouteIcon } from "@/components/technical-site-audits/icons";
+
+const FEATURES = [
+  { Icon: RouteIcon, title: "Chain of gates", text: "Each check independent." },
+  { Icon: ShieldCheckIcon, title: "Deny by default", text: "Nothing granted implicitly." },
+  { Icon: FileSearchIcon, title: "Rights travel", text: "License and purpose with the data." },
+  { Icon: LayersIcon, title: "Versioned & governed", text: "Stable schema, clear provenance." },
+];
+
+/** Section 1 — Hero (understand authorized data access) */
+export default function Hero() {
+  return (
+    <section className="relative w-full overflow-hidden rounded-b-[40px] bg-[#0A3A3E] lg:rounded-b-[80px]">
+      <Image
+        src="/images/api-data-access/hero-background-access-denied.webp"
+        alt=""
+        fill
+        preload
+        sizes="100vw"
+        className="object-cover"
+      />
+      <div aria-hidden="true" className="absolute inset-0 bg-[#0A3A3E]/70" />
+
+      <div className="relative mx-auto max-w-[1440px] px-5 pb-14 pt-16 sm:px-10 sm:pt-20 lg:px-[100px] lg:pb-[72px] lg:pt-[120px]">
+        <div className="grid grid-cols-1 items-center gap-12 xl:grid-cols-[1fr_500px] xl:gap-10 min-[1440px]:gap-14">
+          <div className="flex flex-col items-start gap-5">
+            <p className="animate-zq-fade-up text-[13px] font-semibold uppercase leading-[20.8px] tracking-[1.56px] text-[#8FE0D6]">
+              By operating model · Authorized data workflows
+            </p>
+            <SplitText
+              as="h1"
+              immediate
+              lines={["Understand", "authorized data", "access."]}
+              className="text-[34px] font-bold leading-[1.04] tracking-[-0.025em] text-white sm:text-6xl lg:text-[72px] lg:leading-[76px] xl:text-[56px] xl:leading-[1.04] min-[1440px]:text-[72px] min-[1440px]:leading-[76px] lg:[&>span]:whitespace-nowrap"
+            />
+            <p
+              className="animate-zq-fade-up max-w-[590px] text-lg leading-8 text-[#CFE7E4]"
+              style={{ animationDelay: "260ms" }}
+            >
+              See how discovery evidence is meant to be read and exported under
+              governance — with every request passing an independent chain of
+              checks, and rights that travel with the data.
+            </p>
+            <div
+              className="animate-zq-fade-up flex flex-wrap items-center gap-3.5 pt-3"
+              style={{ animationDelay: "380ms" }}
+            >
+              <PrimaryButton href="/#book-demo">Talk to sales</PrimaryButton>
+              <GhostButton href="/#data-trust">Review Data &amp; Trust</GhostButton>
+            </div>
+          </div>
+
+          <div
+            className="animate-zq-fade-up relative h-[300px] w-full max-w-[500px] overflow-hidden rounded-[18px] border border-white/20 shadow-[0_30px_60px_-24px_rgba(0,0,0,0.5)] sm:h-[373px]"
+            style={{ animationDelay: "200ms" }}
+          >
+            <Image
+              src="/images/api-data-access/hero-team-reviewing-access.webp"
+              alt="Three colleagues with ID lanyards reviewing work at office monitors"
+              fill
+              sizes="(max-width: 1280px) 100vw, 500px"
+              className="object-cover"
+            />
+          </div>
+        </div>
+
+        <ul className="mt-16 grid grid-cols-1 gap-6 border-t border-white/10 pt-10 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4 lg:gap-8 lg:pt-12">
+          {FEATURES.map(({ Icon, title, text }) => (
+            <li key={title} className="flex items-start gap-3">
+              <Icon className="mt-0.5 size-[22px] shrink-0 text-[#00C8B8]" />
+              <div>
+                <p className="text-[15px] font-semibold leading-6 text-white">{title}</p>
+                <p className="text-[13px] leading-5 text-[#B8D6D3]">{text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
