@@ -90,17 +90,17 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "Multi-brand governance", href: "/multi-brand-governance" },
           { label: "Global visibility", href: "#global-visibility" },
-          { label: "AI answer discoverability", href: "#ai-discoverability" },
-          { label: "Organic + paid coordination", href: "#organic-paid" },
+          { label: "AI answer discoverability", href: "/ai-answer-discoverability" },
+          { label: "Organic + paid coordination", href: "/organic-paid-coordination" },
         ],
       },
       {
         heading: "By operating model",
         links: [
-          { label: "Multi-tenant administration", href: "#multi-tenant" },
-          { label: "API & data access", href: "#api-data-access" },
-          { label: "Private evidence overlay", href: "#private-evidence" },
-          { label: "ZoikoVertex integration", href: "#zoikovertex" },
+          { label: "Multi-tenant administration", href: "/multi-tenant-administration" },
+          { label: "API & data access", href: "/api-data-access" },
+          { label: "Private evidence overlay", href: "/private-evidence-overlay" },
+          { label: "ZoikoVertex integration", href: "/zoikovertex-integration" },
         ],
       },
     ],
