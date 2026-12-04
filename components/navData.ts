@@ -81,7 +81,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "CMOs & growth leaders", href: "#cmo-growth" },
           { label: "SEO & content teams", href: "#seo-content-teams" },
-          { label: "Market analysts", href: "#market-analysts" },
+          { label: "Market analysts", href: "/market-analysts" },
           { label: "Developers & data teams", href: "#developers-data" },
         ],
       },
