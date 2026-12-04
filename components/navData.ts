@@ -115,7 +115,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Discover & diagnose",
         links: [
-          { label: "Find missing AI citations", href: "#missing-ai-citations" },
+          { label: "Find missing AI citations", href: "/find-missing-ai-citations" },
           { label: "Audit technical SEO", href: "#audit-technical-seo" },
           { label: "Compare competitors", href: "#compare-competitors" },
           { label: "Identify keyword gaps", href: "#keyword-gaps" },
