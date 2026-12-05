@@ -1,0 +1,69 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Reveal, SplitText } from "@/components/home";
+
+/** Section 14 — CTA (Compare markets with evidence you can stand behind.) */
+export default function Cta() {
+  return (
+    <section className="w-full bg-white px-3 py-12">
+      <div
+        className="relative mx-auto flex min-h-[440px] max-w-[1416px] items-center justify-center overflow-hidden rounded-[40px] lg:min-h-[484px] lg:rounded-[80px]"
+        style={{
+          backgroundImage:
+            "radial-gradient(ellipse 72.6% 103.2% at 50% 0%, #0B4F58 0%, #07323A 55%, #062A2E 100%)",
+        }}
+      >
+        <Image
+          src="/images/compare-countries/cta-background.png"
+          alt=""
+          fill
+          sizes="(max-width: 1440px) 100vw, 1416px"
+          className="object-cover"
+        />
+
+        <Reveal className="relative z-10 w-full">
+          <div className="mx-auto flex max-w-[900px] flex-col items-center gap-4 px-6 py-16 text-center sm:px-12 lg:py-24">
+            <p className="text-[14px] font-semibold leading-[16.8px] text-[#5BE3D6]">
+              / Next step
+            </p>
+            <SplitText
+              as="h2"
+              lines={[
+                "Compare markets with evidence you",
+                "can stand behind.",
+              ]}
+              className="text-3xl font-bold leading-[1.12] tracking-[-0.025em] text-white sm:text-5xl sm:leading-[53.76px]"
+            />
+            <p className="max-w-[740px] text-lg leading-7 text-white/85 sm:text-[20px] sm:leading-[32px]">
+              Talk to the team about what is covered for the markets you care
+              about. Your
+              <br className="hidden md:inline" /> private data stays private.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <Link
+                href="/#book-demo"
+                className="inline-flex h-14 items-center justify-center gap-2.5 rounded-full bg-[#00C8B8] px-[29px] text-base font-semibold leading-none text-[#07282C] transition-colors hover:bg-[#19DAC9]"
+              >
+                <span>Book a Demo</span>
+                <Image
+                  src="/images/compare-countries/icons/arrow-dark.svg"
+                  alt=""
+                  width={18}
+                  height={18}
+                  unoptimized
+                  className="size-[18px] shrink-0"
+                />
+              </Link>
+              <Link
+                href="#coverage-grid"
+                className="inline-flex h-14 items-center justify-center rounded-full border border-white/35 bg-white/[0.07] px-[29px] text-base font-semibold leading-none text-white transition-colors hover:bg-white/15"
+              >
+                <span>See Coverage &amp; Freshness</span>
+              </Link>
+            </div>
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
