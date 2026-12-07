@@ -68,7 +68,7 @@ const FOOTER_ROW_1: FooterSection[] = [
     title: "Use cases",
     links: [
       { label: "Find missing AI citations", href: "/find-missing-ai-citations" },
-      { label: "Compare competitors", href: "#compare-competitors" },
+      { label: "Compare competitors", href: "/compare-competitors" },
       { label: "Identify keyword gaps", href: "#keyword-gaps" },
       { label: "Compare countries", href: "#compare-countries" },
       { label: "Improve local presence", href: "#local-presence" },
