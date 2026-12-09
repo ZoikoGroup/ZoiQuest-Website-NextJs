@@ -45,8 +45,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "Competitor benchmarking", href: "/competitor-benchmarking" },
           { label: "Backlink intelligence", href: "/backlink-intelligence" },
-          { label: "Share of voice", href: "#share-of-voice" },
-          { label: "Market demand", href: "#market-demand" },
+          { label: "Share of voice", href: "/share-of-voice" },
+          { label: "Market demand", href: "/market-demand" },
         ],
       },
       {
