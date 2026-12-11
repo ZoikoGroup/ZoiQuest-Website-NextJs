@@ -169,8 +169,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Security & privacy",
         links: [
-          { label: "Security overview", href: "#security-overview" },
-          { label: "Data protection", href: "#data-protection" },
+          { label: "Security overview", href: "/security-overview" },
+          { label: "Data protection", href: "/data-protection" },
           { label: "Tenant isolation", href: "#tenant-isolation" },
           { label: "Privacy center", href: "#privacy-policy" },
         ],
