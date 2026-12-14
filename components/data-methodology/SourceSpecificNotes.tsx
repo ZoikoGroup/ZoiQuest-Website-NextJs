@@ -1,0 +1,88 @@
+import Image from "next/image";
+import { Reveal, SplitText } from "@/components/home";
+import { CONTAINER } from "@/components/rank-tracking/ui";
+
+const NOTES = [
+  {
+    image: "/images/data-methodology/note-ai.png",
+    icon: "/images/data-methodology/icons/note-ai.svg",
+    title: "AI observations",
+    description:
+      "Prompts and model behaviour are sampled, and answer generation is volatile. A sample is not every answer.",
+  },
+  {
+    image: "/images/data-methodology/note-search.png",
+    icon: "/images/data-methodology/icons/note-search.svg",
+    title: "Search metrics",
+    description:
+      "Provider semantics matter. Search Console figures are source-specific, and not the same as site traffic.",
+  },
+];
+
+/** Section 11 — Source-specific notes (Two kinds of signal that need extra care) */
+export default function SourceSpecificNotes() {
+  return (
+    <section className="w-full bg-[#F4F8F8] py-20 lg:py-[114px]">
+      <div className={CONTAINER}>
+        <Reveal>
+          <div className="grid grid-cols-1 items-end gap-8 lg:grid-cols-2 lg:gap-16">
+            <div className="flex flex-col gap-[15px]">
+              <p className="text-[14px] font-semibold leading-[16.8px] text-[#0A766F]">
+                / Source-specific notes
+              </p>
+              <SplitText
+                as="h2"
+                lines={["Two kinds of signal that", "need extra care"]}
+                className="text-3xl font-bold leading-[1.12] tracking-[-0.025em] text-[#07282C] sm:text-4xl lg:text-[38px] xl:text-[42px] min-[1400px]:text-5xl min-[1400px]:leading-[53.76px]"
+              />
+            </div>
+
+            <div>
+              <p className="max-w-[588px] text-lg leading-7 text-[#4A5F62] sm:text-[20px] sm:leading-[32px]">
+                Both have behaviour that a simple number hides.
+              </p>
+            </div>
+          </div>
+        </Reveal>
+
+        <div className="mt-12 grid grid-cols-1 gap-6 lg:mt-16 lg:grid-cols-2">
+          {NOTES.map((item, idx) => (
+            <Reveal key={item.title} delay={idx * 90}>
+              <article className="flex h-full min-h-[489px] flex-col overflow-hidden rounded-[32px] border border-[#DCE8E8] bg-white">
+                <div className="relative aspect-[606/280] w-full overflow-hidden bg-linear-to-br from-[#0F5058] to-[#07282C]">
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    sizes="(min-width: 1024px) 608px, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+
+                <div className="flex flex-1 flex-col p-7">
+                  <span className="flex size-12 shrink-0 items-center justify-center rounded-[14px] bg-[#E0F4F1]">
+                    <Image
+                      src={item.icon}
+                      alt=""
+                      width={22}
+                      height={22}
+                      unoptimized
+                      className="size-[22px]"
+                    />
+                  </span>
+
+                  <h3 className="mt-3 text-[24px] font-bold leading-[31.2px] tracking-[-0.01em] text-[#07282C]">
+                    {item.title}
+                  </h3>
+                  <p className="mt-3 text-[15px] leading-6 text-[#4A5F62]">
+                    {item.description}
+                  </p>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

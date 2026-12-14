@@ -1,0 +1,13 @@
+export { default as Hero } from "./Hero";
+export { default as WhatIsChanging } from "./WhatIsChanging";
+export { default as ExecutiveQuestions } from "./ExecutiveQuestions";
+export { default as EvidenceNotRoi } from "./EvidenceNotRoi";
+export { default as BeforePlanning } from "./BeforePlanning";
+export { default as SignalToDecision } from "./SignalToDecision";
+export { default as BoardReady } from "./BoardReady";
+export { default as TimeToUnderstanding } from "./TimeToUnderstanding";
+export { default as OneConnectedView } from "./OneConnectedView";
+export { default as Audience } from "./Audience";
+export { default as EvidenceBanner } from "./EvidenceBanner";
+export { default as Faq } from "./Faq";
+export { default as Cta } from "./Cta";

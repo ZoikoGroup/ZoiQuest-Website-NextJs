@@ -1,0 +1,18 @@
+<svg width="1440" height="828" viewBox="0 0 1440 828" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_629_7031" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="828">
+<rect width="1440" height="827.5" fill="url(#paint0_radial_629_7031)"/>
+</mask>
+<g mask="url(#mask0_629_7031)">
+<rect width="1440" height="827.5" fill="url(#paint1_radial_629_7031)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_629_7031" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180.8 248.25) scale(520 383.821)">
+<stop/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_629_7031" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 413.75) scale(1018.23 585.131)">
+<stop offset="0.0771389" stop-color="#5BE3D6" stop-opacity="0.22"/>
+<stop offset="0.0899954" stop-color="#5BE3D6" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

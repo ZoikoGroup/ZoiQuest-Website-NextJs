@@ -45,8 +45,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "Competitor benchmarking", href: "/competitor-benchmarking" },
           { label: "Backlink intelligence", href: "/backlink-intelligence" },
-          { label: "Share of voice", href: "#share-of-voice" },
-          { label: "Market demand", href: "#market-demand" },
+          { label: "Share of voice", href: "/share-of-voice" },
+          { label: "Market demand", href: "/market-demand" },
         ],
       },
       {
@@ -116,18 +116,18 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         heading: "Discover & diagnose",
         links: [
           { label: "Find missing AI citations", href: "/find-missing-ai-citations" },
-          { label: "Audit technical SEO", href: "#audit-technical-seo" },
-          { label: "Compare competitors", href: "#compare-competitors" },
+          { label: "Audit technical SEO", href: "/audit-technical-seo" },
+          { label: "Compare competitors", href: "/compare-competitors" },
           { label: "Identify keyword gaps", href: "#keyword-gaps" },
         ],
       },
       {
         heading: "Plan & optimize",
         links: [
-          { label: "Prioritize content", href: "#prioritize-content" },
-          { label: "Improve internal links", href: "#internal-links" },
-          { label: "Understand brand sentiment", href: "#brand-sentiment" },
-          { label: "Understand audience demand", href: "#audience-demand" },
+          { label: "Prioritize content", href: "/prioritize-content" },
+          { label: "Improve internal links", href: "/improve-internal-links" },
+          { label: "Understand brand sentiment", href: "/understand-brand-sentiment" },
+          { label: "Understand audience demand", href: "/understand-audience-demand" },
         ],
       },
       {
@@ -135,8 +135,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "Compare countries", href: "#compare-countries" },
           { label: "Explain visibility changes", href: "#visibility-changes" },
-          { label: "Client & board reports", href: "#client-board-reports" },
-          { label: "Monitor agent traffic", href: "#agent-traffic" },
+          { label: "Client & board reports", href: "/client-and-board-reports" },
+          { label: "Monitor agent traffic", href: "/monitor-agent-traffic" },
         ],
       },
       {
@@ -169,8 +169,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Security & privacy",
         links: [
-          { label: "Security overview", href: "#security-overview" },
-          { label: "Data protection", href: "#data-protection" },
+          { label: "Security overview", href: "/security-overview" },
+          { label: "Data protection", href: "/data-protection" },
           { label: "Tenant isolation", href: "#tenant-isolation" },
           { label: "Privacy center", href: "#privacy-policy" },
         ],
