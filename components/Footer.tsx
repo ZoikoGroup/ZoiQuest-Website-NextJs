@@ -93,7 +93,7 @@ const FOOTER_ROW_2: FooterSection[] = [
       { label: "Security overview", href: "#security-overview" },
       { label: "Data protection", href: "#data-protection" },
       { label: "Tenant isolation", href: "#tenant-isolation" },
-      { label: "Agent safety", href: "#agent-safety" },
+      { label: "Agent safety", href: "/agent-safety" },
       { label: "Audit & decision trail", href: "#audit-trail" },
     ],
   },
