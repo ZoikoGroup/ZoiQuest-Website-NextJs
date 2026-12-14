@@ -1,0 +1,13 @@
+export { default as SubprocessorsHero } from "./SubprocessorsHero";
+export { default as RoleDefinitions } from "./RoleDefinitions";
+export { default as SupplierCategories } from "./SupplierCategories";
+export { default as LocationDimensions } from "./LocationDimensions";
+export { default as DataCategories } from "./DataCategories";
+export { default as ResidencyVsTransfer } from "./ResidencyVsTransfer";
+export { default as RegionCommitments } from "./RegionCommitments";
+export { default as ChangeNotices } from "./ChangeNotices";
+export { default as ChangeHistory } from "./ChangeHistory";
+export { default as EvidenceLimitations } from "./EvidenceLimitations";
+export { default as ObjectionsAndQuestions } from "./ObjectionsAndQuestions";
+export { default as RelatedGovernance } from "./RelatedGovernance";
+export { default as ResidencyFaq } from "./ResidencyFaq";

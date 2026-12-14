@@ -1,0 +1,14 @@
+export { default as PricingHero } from "./PricingHero";
+export { default as PricingPlansProposed } from "./PricingPlansProposed";
+export { default as PricingBillingCurrency } from "./PricingBillingCurrency";
+export { default as PricingCompareCapabilities } from "./PricingCompareCapabilities";
+export { default as PricingFeatureDefinitions } from "./PricingFeatureDefinitions";
+export { default as PricingUsageLimits } from "./PricingUsageLimits";
+export { default as PricingHonestByDesign } from "./PricingHonestByDesign";
+export { default as PricingSecurityAndDataRights } from "./PricingSecurityAndDataRights";
+export { default as PricingAlreadyCustomer } from "./PricingAlreadyCustomer";
+export { default as PricingEnterpriseProcurement } from "./PricingEnterpriseProcurement";
+export { default as PricingTalkToUs } from "./PricingTalkToUs";
+export { default as PricingTermsAndPolicies } from "./PricingTermsAndPolicies";
+export { default as PricingOfferUpdates } from "./PricingOfferUpdates";
+export { default as PricingFaq } from "./PricingFaq";
