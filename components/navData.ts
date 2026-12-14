@@ -232,10 +232,10 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Get help",
         links: [
-          { label: "Documentation", href: "#documentation" },
-          { label: "Help center", href: "#help-center" },
-          { label: "Contact support", href: "#contact-support" },
-          { label: "Release notes", href: "#release-notes" },
+          { label: "Documentation", href: "/documentation" },
+          { label: "Help center", href: "/help-center" },
+          { label: "Contact support", href: "/contact-support" },
+          { label: "Release notes", href: "/release-notes" },
         ],
       },
     ],

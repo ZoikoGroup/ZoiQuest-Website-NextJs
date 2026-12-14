@@ -104,7 +104,7 @@ const FOOTER_ROW_2: FooterSection[] = [
       { label: "Integration catalog", href: "#integration-catalog" },
       { label: "Webhooks", href: "#webhooks" },
       { label: "ZoikoVertex integration", href: "#zoikovertex" },
-      { label: "Documentation", href: "#documentation" },
+      { label: "Documentation", href: "/documentation" },
     ],
   },
   {
@@ -132,8 +132,8 @@ const FOOTER_ROW_2: FooterSection[] = [
     links: [
       { label: "Pricing", href: "#pricing" },
       { label: "Book a demo", href: "#book-demo" },
-      { label: "Help center", href: "#help-center" },
-      { label: "Contact support", href: "#contact-support" },
+      { label: "Help center", href: "/help-center" },
+      { label: "Contact support", href: "/contact-support" },
       { label: "Release notes", href: "#release-notes" },
     ],
   },

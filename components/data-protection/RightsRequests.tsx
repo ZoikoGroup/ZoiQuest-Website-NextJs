@@ -95,7 +95,7 @@ export default function RightsRequests() {
                   </p>
                 </div>
                 <Link
-                  href="/#help-center"
+                  href="/help-center"
                   className="inline-flex items-center gap-2 pt-2 text-[16px] font-bold text-[#00C8B8] transition-opacity hover:opacity-85"
                 >
                   <span>Visit the Help center</span>
