@@ -187,7 +187,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Governance",
         links: [
-          { label: "Agent safety", href: "#agent-safety" },
+          { label: "Agent safety", href: "/agent-safety" },
           { label: "Audit & decision trail", href: "#audit-trail" },
           { label: "Data rights & licensing", href: "#data-rights" },
           { label: "Subprocessors & residency", href: "#subprocessors" },
