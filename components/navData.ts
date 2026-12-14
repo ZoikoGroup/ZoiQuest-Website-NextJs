@@ -180,8 +180,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "API overview", href: "#api-overview" },
           { label: "Integration catalog", href: "#integration-catalog" },
-          { label: "Webhooks", href: "#webhooks" },
-          { label: "MCP & SDKs", href: "#mcp-sdks" },
+          { label: "Webhooks", href: "/webhooks" },
+          { label: "MCP & SDKs", href: "/mcp-and-sdks" },
         ],
       },
       {
@@ -190,7 +190,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
           { label: "Agent safety", href: "#agent-safety" },
           { label: "Audit & decision trail", href: "#audit-trail" },
           { label: "Data rights & licensing", href: "#data-rights" },
-          { label: "Subprocessors & residency", href: "#subprocessors" },
+          { label: "Subprocessors & residency", href: "/subprocessors-residency" },
         ],
       },
     ],
