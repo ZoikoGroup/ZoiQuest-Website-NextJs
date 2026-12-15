@@ -307,7 +307,7 @@ export default function Header() {
             })}
 
             <Link
-              href="#pricing"
+              href="/pricing"
               onMouseEnter={scheduleClose}
               className="inline-flex min-h-11 items-center rounded-[10px] border-b-2 border-transparent px-2.5 py-3 text-sm font-semibold leading-5 text-[#0C2E30] transition-colors hover:bg-[#F3F8F8] xl:px-3"
             >
@@ -519,7 +519,7 @@ export default function Header() {
               })}
 
               <Link
-                href="#pricing"
+                href="/pricing"
                 onClick={() => setMobileOpen(false)}
                 className="py-2 text-xs font-semibold text-[#466B6F] hover:text-[#0C2E30]"
               >

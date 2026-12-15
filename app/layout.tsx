@@ -13,6 +13,9 @@ const onest = Onest({
 export const metadata: Metadata = {
   title: "ZoiQuest",
   description: "Search, AI visibility, and competitive intelligence platform",
+  verification: {
+    google: "2ZAg2U8rRJ6BNKhdJx1SPfiTNmN607AfM9Exq8wEoSQ",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
