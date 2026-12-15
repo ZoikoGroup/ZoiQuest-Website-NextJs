@@ -217,7 +217,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
           { label: "SEO/AEO checklists", href: "#checklists" },
           { label: "Templates", href: "#templates" },
           { label: "Learning library", href: "#learning-library" },
-          { label: "Product walkthroughs", href: "#walkthroughs" },
+          { label: "Product walkthroughs", href: "/product-walkthroughs" },
         ],
       },
       {
