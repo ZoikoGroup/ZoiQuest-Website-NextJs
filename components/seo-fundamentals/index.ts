@@ -1,0 +1,14 @@
+export { default as Hero } from "./Hero";
+export { default as WhoItsFor } from "./WhoItsFor";
+export { default as WhatSeoMeans } from "./WhatSeoMeans";
+export { default as HowSearchWorks } from "./HowSearchWorks";
+export { default as HelpfulContent } from "./HelpfulContent";
+export { default as TitlesHeadings } from "./TitlesHeadings";
+export { default as Accessibility } from "./Accessibility";
+export { default as CrawlingIndexing } from "./CrawlingIndexing";
+export { default as SearchAppearance } from "./SearchAppearance";
+export { default as MeasuringResults } from "./MeasuringResults";
+export { default as SelfCheck } from "./SelfCheck";
+export { default as Sources } from "./Sources";
+export { default as NextSteps } from "./NextSteps";
+export { default as Faq } from "./Faq";

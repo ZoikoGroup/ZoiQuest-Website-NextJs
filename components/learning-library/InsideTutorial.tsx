@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Reveal, SplitText } from "@/components/home";
 import { CONTAINER } from "@/components/rank-tracking/ui";
 
@@ -121,12 +122,18 @@ export default function InsideTutorial() {
                   READ FIRST
                 </p>
                 <div className="mt-2 flex flex-wrap gap-2">
-                  <span className="inline-flex h-8 items-center rounded-full border border-[#C9D9D9] px-3.5 text-[13px] font-semibold leading-[17.76px] text-[#0C2E30]">
+                  <Link
+                    href="/seo-fundamentals"
+                    className="inline-flex h-8 items-center rounded-full border border-[#C9D9D9] px-3.5 text-[13px] font-semibold leading-[17.76px] text-[#0C2E30] transition-colors hover:border-[#00C8B8] hover:text-[#0A6B66]"
+                  >
                     SEO fundamentals guide
-                  </span>
-                  <span className="inline-flex h-8 items-center rounded-full border border-[#C9D9D9] px-3.5 text-[13px] font-semibold leading-[17.76px] text-[#0C2E30]">
+                  </Link>
+                  <Link
+                    href="/seo-fundamentals#crawling-indexing"
+                    className="inline-flex h-8 items-center rounded-full border border-[#C9D9D9] px-3.5 text-[13px] font-semibold leading-[17.76px] text-[#0C2E30] transition-colors hover:border-[#00C8B8] hover:text-[#0A6B66]"
+                  >
                     Crawling, indexing and ranking
-                  </span>
+                  </Link>
                 </div>
               </div>
 
