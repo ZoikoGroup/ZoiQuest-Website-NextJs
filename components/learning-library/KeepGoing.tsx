@@ -37,7 +37,7 @@ const RESOURCES: {
     title: "AI search glossary",
     description: "Plain definitions of every term.",
     image: "/images/learning-library/practice-glossary.webp",
-    href: "#ai-search-glossary",
+    href: "/ai-search-glossary",
   },
   {
     tag: "GET HELP",

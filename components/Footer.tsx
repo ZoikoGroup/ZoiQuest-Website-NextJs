@@ -31,7 +31,7 @@ const FOOTER_ROW_1: FooterSection[] = [
       { label: "Prompt research", href: "#prompt-research" },
       { label: "Answer mentions & citations", href: "#answer-mentions" },
       { label: "Entity & source intelligence", href: "#entity-intelligence" },
-      { label: "AEO guide", href: "#aeo-guide" },
+      { label: "AEO guide", href: "/aeo-guide" },
     ],
   },
   {
@@ -110,9 +110,9 @@ const FOOTER_ROW_2: FooterSection[] = [
   {
     title: "Learn & research",
     links: [
-      { label: "SEO fundamentals", href: "#seo-fundamentals" },
-      { label: "GEO guide", href: "#geo-guide" },
-      { label: "AI search glossary", href: "#ai-search-glossary" },
+      { label: "SEO fundamentals", href: "/seo-fundamentals" },
+      { label: "GEO guide", href: "/geo-guide" },
+      { label: "AI search glossary", href: "/ai-search-glossary" },
       { label: "Research benchmarks", href: "#research-benchmarks" },
       { label: "Search & AI updates", href: "#search-ai-updates" },
     ],

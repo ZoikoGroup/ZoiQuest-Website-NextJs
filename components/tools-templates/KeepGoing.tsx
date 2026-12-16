@@ -44,7 +44,7 @@ const RESOURCES: {
       </>
     ),
     image: "/images/tools-templates/rel-glossary.webp",
-    href: "#ai-search-glossary",
+    href: "/ai-search-glossary",
   },
   {
     tag: "GET HELP",
