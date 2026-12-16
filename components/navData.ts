@@ -205,10 +205,10 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Learn the fundamentals",
         links: [
-          { label: "SEO fundamentals", href: "#seo-fundamentals" },
-          { label: "AEO guide", href: "#aeo-guide" },
-          { label: "GEO guide", href: "#geo-guide" },
-          { label: "AI search glossary", href: "#ai-search-glossary" },
+          { label: "SEO fundamentals", href: "/seo-fundamentals" },
+          { label: "AEO guide", href: "/aeo-guide" },
+          { label: "GEO guide", href: "/geo-guide" },
+          { label: "AI search glossary", href: "/ai-search-glossary" },
         ],
       },
       {

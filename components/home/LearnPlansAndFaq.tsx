@@ -12,7 +12,7 @@ const LEARN_DISCIPLINES = [
     title: "Search engine optimization",
     description:
       "Rankings, keywords, links and site health — the foundations of classic search.",
-    href: "#seo-fundamentals",
+    href: "/seo-fundamentals",
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
         <circle cx="9" cy="9" r="5.25" stroke="currentColor" strokeWidth="1.65" />
@@ -25,7 +25,7 @@ const LEARN_DISCIPLINES = [
     title: "Answer engine optimization",
     description:
       "How questions, sources and context shape whether you appear in generated answers.",
-    href: "#aeo-guide",
+    href: "/aeo-guide",
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
         <path
@@ -42,7 +42,7 @@ const LEARN_DISCIPLINES = [
     title: "Generative engine optimization",
     description:
       "Evidence-led discoverability across generative engines — never guaranteed.",
-    href: "#geo-guide",
+    href: "/geo-guide",
     icon: (
       <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
         <path
@@ -63,7 +63,7 @@ const GUIDE_CARDS = [
     description:
       "How classic search visibility works, and where it still matters most.",
     image: "/images/home/SEO fundamentals.png",
-    href: "#seo-fundamentals",
+    href: "/seo-fundamentals",
   },
   {
     tag: "AEO",
@@ -71,7 +71,7 @@ const GUIDE_CARDS = [
     description:
       "How answer engines pick sources — and how to understand your presence.",
     image: "/images/home/Answer engine optimization.png",
-    href: "#aeo-guide",
+    href: "/aeo-guide",
   },
   {
     tag: "GEO",
@@ -79,7 +79,7 @@ const GUIDE_CARDS = [
     description:
       "Evidence-led discoverability across generative engines, explained.",
     image: "/images/home/Generative engine optimization.png",
-    href: "#geo-guide",
+    href: "/geo-guide",
   },
 ];
 
