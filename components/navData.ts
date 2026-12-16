@@ -223,10 +223,10 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
       {
         heading: "Research & insights",
         links: [
-          { label: "Research benchmarks", href: "#research-benchmarks" },
+          { label: "Research benchmarks", href: "/research-benchmarks" },
           { label: "Market briefings", href: "#market-briefings" },
           { label: "Search & AI updates", href: "#search-ai-updates" },
-          { label: "Methodology notes", href: "#methodology-notes" },
+          { label: "Methodology notes", href: "/methodology-notes" },
         ],
       },
       {
