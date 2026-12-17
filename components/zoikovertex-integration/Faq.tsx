@@ -1,78 +1,102 @@
 "use client";
 
 import { useState } from "react";
-import { Reveal } from "@/components/home";
-import { SectionHeader } from "@/components/ai-visibility/parts";
-import { H2_FIT } from "@/components/content-opportunities/ui";
-import { ChevronDownIcon } from "@/components/rank-tracking/icons";
-import { CONTAINER } from "@/components/rank-tracking/ui";
+import Image from "next/image";
+import { Reveal, SplitText } from "@/components/home";
+import { CONTAINER, H2 } from "@/components/rank-tracking/ui";
 
-const FAQS = [
-  {
-    question: "Are ZoiQuest and ZoikoVertex the same product?",
-    answer:
-      "No. ZoiQuest is discovery intelligence; ZoikoVertex is marketing execution. They're separate products with separate subscriptions, entitlements and data rights, and each is useful entirely on its own. They connect only when you explicitly choose to connect them.",
-  },
-  {
-    question: "Does connecting them share my data automatically?",
-    answer:
-      "No. Nothing flows between the products until you grant it, and even then a handoff carries only the topic, source context and scope of the grant. Raw tenant data, credentials and standing access never cross over.",
-  },
-  {
-    question: "Is execution automated or one-click?",
-    answer:
-      "No. A reviewed decision in ZoiQuest passes through an explicit grant, a separate ZoikoVertex entitlement and workspace authorization, and a human approves before anything runs. There is no one-click automation of real-world actions.",
-  },
-  {
-    question: "Can I undo a connection?",
-    answer:
-      "Yes. Grants are scoped and revocable, and revoking one stops future handoffs cleanly. Intelligence work in ZoiQuest can also be re-run or undone — coupling is a choice you keep making, not a door that locks behind you.",
-  },
-  {
-    question: "Is this a bundle with unified billing?",
-    answer:
-      "No bundle is assumed. ZoiQuest and ZoikoVertex are bought independently under distinct contracts, there's no cross-billing by default, and integration entitlement is its own explicitly enabled line — confirmed with sales rather than priced here.",
-  },
-];
+const ICON = "/images/zoikovertex-integration/icons/";
 
-/** Section 12 — ZoikoVertex integration FAQ */
+const FAQ_ITEMS = [
+  {
+    question: "Are ZoiQuest and ZoikoVertex the same service?",
+    answer:
+      "No. ZoiQuest is discovery intelligence. ZoikoVertex is a separately governed product for carrying out reviewed actions.",
+  },
+  {
+    question: "Can I connect them today?",
+    answer:
+      "Where ZoikoVertex is released, connecting the two requires separate customer contracts, explicit workspace authorization, scoped destination grants and human approval rules on each side.",
+  },
+  {
+    question: "Do they share my login or subscription?",
+    answer:
+      "No. ZoiQuest and ZoikoVertex maintain separate accounts, commercial agreements, permissions and security boundaries. Access to one never grants access to the other.",
+  },
+  {
+    question: "Does a ZoiQuest suggestion trigger an action?",
+    answer:
+      "Never on its own. Model outputs and ZoiQuest suggestions are treated as untrusted proposals until ZoikoVertex verifies all five permissions and a person approves the exact revision.",
+  },
+  {
+    question: "Can an agency act for every client?",
+    answer:
+      "No. Grants are scoped client by client, brand by brand and market by market, each with its own expiry date. Access granted by Client A never permits action for Client B.",
+  },
+  {
+    question: "Can every change be undone?",
+    answer:
+      "Not guaranteed. Whether a change can be rolled back depends on the destination and action itself, which is why human review and independent reconciliation records are required.",
+  },
+] as const;
+
 export default function Faq() {
-  const [openIndex, setOpenIndex] = useState(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="w-full bg-white py-20 lg:py-[114px]">
+    <section className="w-full border-t border-[#EDF3F3] bg-white py-20 lg:py-[114px]">
       <div className={CONTAINER}>
-        <SectionHeader titleClassName={H2_FIT} eyebrow="Questions, answered plainly" title="ZoikoVertex integration FAQ" center />
+        <div className="mx-auto max-w-[860px]">
+          <div className="text-center">
+            <Reveal>
+              <p className="text-sm font-bold leading-[22.4px] text-[#0A6B66]">
+                / Integration questions
+              </p>
+            </Reveal>
+            <h2 className={`${H2} mt-3`}>
+              <SplitText text="Frequently asked" />
+            </h2>
+          </div>
 
-        <Reveal delay={100}>
-          <div className="mx-auto mt-12 max-w-[860px] lg:mt-16">
-            {FAQS.map((item, idx) => {
+          <div className="mt-12 divide-y divide-[#D4E2E2] border-b border-[#D4E2E2]">
+            {FAQ_ITEMS.map((item, idx) => {
               const isOpen = openIndex === idx;
-              const panelId = `zvi-faq-${idx}`;
               return (
-                <div key={item.question} className="border-b border-[#DCE8E8]">
-                  <button
-                    type="button"
-                    aria-expanded={isOpen}
-                    aria-controls={panelId}
-                    onClick={() => setOpenIndex(isOpen ? -1 : idx)}
-                    className="flex w-full cursor-pointer items-center justify-between gap-4 px-1 py-5 text-left"
-                  >
-                    <span className="text-lg font-semibold leading-[28.8px] text-[#0C2E30]">{item.question}</span>
-                    <ChevronDownIcon
-                      className={`size-5 shrink-0 text-[#466B6F] transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`}
-                    />
-                  </button>
-                  {isOpen && (
-                    <div id={panelId} className="max-w-[766px] px-1 pb-6">
-                      <p className="text-base leading-[25.6px] text-[#51696B]">{item.answer}</p>
-                    </div>
-                  )}
-                </div>
+                <Reveal key={item.question} delay={idx * 45}>
+                  <div>
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      onClick={() => setOpenIndex(isOpen ? null : idx)}
+                      className="flex w-full items-center justify-between gap-4 py-6 text-left"
+                    >
+                      <h3 className="text-[17px] font-bold leading-[1.35] text-[#0C2E30]">
+                        {item.question}
+                      </h3>
+                      <Image
+                        src={`${ICON}faq-chevron.svg`}
+                        alt=""
+                        width={20}
+                        height={20}
+                        className={`h-5 w-5 shrink-0 transition-transform duration-200 ${
+                          isOpen ? "rotate-0" : "rotate-180"
+                        }`}
+                        aria-hidden="true"
+                      />
+                    </button>
+                    {isOpen && (
+                      <div className="pb-6">
+                        <p className="text-[15px] leading-[1.65] text-[#4C6669]">
+                          {item.answer}
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                </Reveal>
               );
             })}
           </div>
-        </Reveal>
+        </div>
       </div>
     </section>
   );
