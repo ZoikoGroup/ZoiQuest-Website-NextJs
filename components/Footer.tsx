@@ -121,9 +121,9 @@ const FOOTER_ROW_2: FooterSection[] = [
     title: "Company",
     links: [
       { label: "About ZoiQuest", href: "/about" },
-      { label: "Contact us", href: "#contact" },
+      { label: "Contact us", href: "/contact-us" },
       { label: "Careers", href: "#careers" },
-      { label: "Newsroom", href: "#newsroom" },
+      { label: "Newsroom", href: "/newsroom" },
       { label: "Press & brand resources", href: "/press-brand-resources" },
     ],
   },
