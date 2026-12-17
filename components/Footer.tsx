@@ -18,7 +18,7 @@ const FOOTER_ROW_1: FooterSection[] = [
     title: "Search & SEO",
     links: [
       { label: "Keyword research", href: "#keyword-research" },
-      { label: "SERP analysis", href: "#serp-analysis" },
+      { label: "SERP analysis", href: "/serp-analysis" },
       { label: "Rank tracking", href: "#rank-tracking" },
       { label: "Technical site audits", href: "#technical-site-audits" },
       { label: "International & local SEO", href: "#international-local-seo" },
@@ -114,7 +114,7 @@ const FOOTER_ROW_2: FooterSection[] = [
       { label: "GEO guide", href: "/geo-guide" },
       { label: "AI search glossary", href: "/ai-search-glossary" },
       { label: "Research benchmarks", href: "#research-benchmarks" },
-      { label: "Search & AI updates", href: "#search-ai-updates" },
+      { label: "Search & AI updates", href: "/search-ai-updates" },
     ],
   },
   {
@@ -124,7 +124,7 @@ const FOOTER_ROW_2: FooterSection[] = [
       { label: "Contact us", href: "#contact" },
       { label: "Careers", href: "#careers" },
       { label: "Newsroom", href: "#newsroom" },
-      { label: "Press & brand resources", href: "#press" },
+      { label: "Press & brand resources", href: "/press-brand-resources" },
     ],
   },
   {
