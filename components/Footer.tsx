@@ -51,7 +51,7 @@ const FOOTER_ROW_1: FooterSection[] = [
       { label: "Reports & governed workflows", href: "#reports-workflows" },
       { label: "Prioritize content", href: "#prioritize-content" },
       { label: "Improve internal links", href: "#internal-links" },
-      { label: "Explain visibility changes", href: "#visibility-changes" },
+      { label: "Explain visibility changes", href: "/footer-explain-visibility-changes" },
     ],
   },
   {
@@ -122,7 +122,7 @@ const FOOTER_ROW_2: FooterSection[] = [
     links: [
       { label: "About ZoiQuest", href: "/about" },
       { label: "Contact us", href: "/contact-us" },
-      { label: "Careers", href: "#careers" },
+      { label: "Careers", href: "/careers" },
       { label: "Newsroom", href: "/newsroom" },
       { label: "Press & brand resources", href: "/press-brand-resources" },
     ],
