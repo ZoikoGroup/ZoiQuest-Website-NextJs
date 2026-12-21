@@ -26,7 +26,7 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         heading: "Search intelligence",
         links: [
           { label: "Keyword research", href: "#keyword-research" },
-          { label: "SERP analysis", href: "#serp-analysis" },
+          { label: "SERP analysis", href: "/serp-analysis" },
           { label: "Rank tracking", href: "/rank-tracking" },
           { label: "Technical site audits", href: "/technical-site-audits" },
         ],
@@ -225,6 +225,8 @@ export const MEGA_MENU_SECTIONS: MegaMenuSection[] = [
         links: [
           { label: "Research benchmarks", href: "/research-benchmarks" },
           { label: "Market briefings", href: "#market-briefings" },
+          { label: "Search & AI updates", href: "/search-ai-updates" },
+          { label: "Methodology notes", href: "#methodology-notes" },
           { label: "Search & AI updates", href: "#search-ai-updates" },
           { label: "Methodology notes", href: "/methodology-notes" },
         ],
